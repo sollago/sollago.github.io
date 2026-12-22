@@ -436,6 +436,19 @@ footer .powered-by + .powered-by::before{ content: '· '; }
 
 
 /* ==========================================================
+   "PAGE NOT FOUND" PAGE: same column as the other pages
+   ========================================================== */
+.universal-wrapper{
+    max-width: $page-width;
+    padding: 0 15px;
+}
+.universal-wrapper > h1{
+    font-size: 2.3rem;
+    margin: 1.6rem 0 1.2rem;
+}
+
+
+/* ==========================================================
    SMALL SCREENS
    ========================================================== */
 @media (max-width: 767px){
