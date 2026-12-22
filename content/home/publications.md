@@ -40,7 +40,7 @@ design:
 <div class="pub-list">
 
 <div class="pub">
-<p>Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). <b>Are heritage speakers one step ahead in ongoing processes of diachronic change? Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension of null object constructions.</b> <em>Linguistic Approaches to Bilingualism</em>, 16(3), 369–395.</p>
+<p>Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). <b>Are heritage speakers one step ahead in ongoing processes of diachronic change? Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension of null object constructions.</b> <em>Linguistic Approaches to Bilingualism</em>, 16(3), <span class="pages">369–395</span>.</p>
 <a class="pub-link" href="https://doi.org/10.1075/lab.25014.rin" target="_blank" rel="noopener">Publication</a>
 <a class="pub-link" href="https://doi.org/10.17605/OSF.IO/WBNY8" target="_blank" rel="noopener">Data</a>
 </div>
@@ -52,7 +52,7 @@ design:
 </div>
 
 <div class="pub">
-<p>Oltrogge, E., Veríssimo, J., Patil, U., & <strong>Lago, S.</strong> (2025). <b>Memory retrieval and prediction interact in sentence comprehension: an experimental evaluation of a cue-based retrieval model.</b> <em>Journal of Memory and Language</em>, 144, 1–20.</p>
+<p>Oltrogge, E., Veríssimo, J., Patil, U., & <strong>Lago, S.</strong> (2025). <b>Memory retrieval and prediction interact in sentence comprehension: An experimental evaluation of a cue-based retrieval model.</b> <em>Journal of Memory and Language</em>, 144, <span class="pages">1–20</span>.</p>
 <a class="pub-link" href="https://doi.org/10.1016/j.jml.2025.104651" target="_blank" rel="noopener">Publication</a>
 <a class="pub-link" href="https://doi.org/10.17605/OSF.IO/PDX5Q" target="_blank" rel="noopener">Data</a>
 </div>

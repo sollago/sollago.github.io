@@ -1,0 +1,3 @@
+# Own wording for texts of the template
+- id: published_with
+  translation: Built with {wowchemy}

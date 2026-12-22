@@ -16,8 +16,8 @@ organizations:
 # Interests to show in About widget
 interests:
 - Psycholinguistics
-- Romance Languages
-- Second Language Processing
+- Romance languages
+- Second language processing
 - Multilingualism
 
 # Education to show in About widget

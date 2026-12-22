@@ -94,6 +94,11 @@ $line: #d9dfe4;
 $line-dark: #454957;
 $page-width: 890px;
 
+// Text size on phones and small tablets (the template uses 14px)
+@media (max-width: 57.99em){
+    html{ font-size: 16px; }
+}
+
 b, strong, .section-subheading{ font-weight: 600; }
 
 h1, h2{
@@ -276,8 +281,9 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
     display: inline;
     margin: 0 0.5rem 0 0;
 }
-.pub b{ font-weight: 600; }          // titles
-.pub strong{ font-weight: inherit; } // your name; use 600 to make it bold
+.pub b{ font-weight: inherit; }      // titles; use 600 to make them bold
+.pub .pages{ white-space: nowrap; }     // keeps page numbers on one line
+.pub strong{ font-weight: 600; }     // your name
 .pub-link{
     display: inline-block;
     font-size: 0.85rem;
@@ -287,7 +293,11 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
 }
 .pub-link:hover{ border-bottom-color: $accent; }
 .dark .pub-link{ border-bottom-color: rgba($accent-dark, 0.4); }
-.see-all-link{ font-weight: 600; }
+.see-all-link{
+    display: inline-block;
+    margin-top: 1.8rem; // space between the last paper and this link
+    font-weight: 600;
+}
 
 
 /* ---------- Teaching: courses in two columns ---------- */
@@ -401,6 +411,17 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
     line-height: 1.55rem;
     margin: 0;
 }
+
+
+/* ==========================================================
+   BOTTOM LINE
+   ========================================================== */
+.site-footer{ text-align: center; }
+footer .powered-by{
+    display: inline;
+    font-size: 0.8rem;
+}
+footer .powered-by + .powered-by::before{ content: '· '; }
 
 
 /* ==========================================================
