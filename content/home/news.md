@@ -19,18 +19,30 @@ design:
   columns: '2'
 
 ---
-<ul class="default">
+<div class="news-list">
 
-<li>
-I got promoted to Associate Professor in October 2024. Related interview (in German) <a target="blank" href=https://aktuelles.uni-frankfurt.de/unireport/goethe-deine-forscher-sol-lago-romanistin>[here]</a>
-</li>
+<div class="card news-item">
+  <div class="news-date">Oct 2026</div>
+  <div>
+    <div class="news-title">Excellence status for Goethe University Frankfurt</div>
+    <div class="news-text">Our university and its partners in Mainz and Darmstadt are now among 15 selected universities and consortia recognized for top-level research in Germany. <a href="https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/rhein-main-universitaeten-in-der-exzellenzstrategie-ausgezeichnet" target="_blank" rel="noopener">Read more</a></div>
+  </div>
+</div>
 
-<br>
+<div class="card news-item">
+  <div class="news-date">Jul 2026</div>
+  <div>
+    <div class="news-title">Invited talk at the International Word Processing Conference</div>
+    <div class="news-text">I gave a talk in Lisbon on how humans and computers process word-internal structure. <a href="https://www.woproc2026.com/" target="_blank" rel="noopener">Read more</a></div>
+  </div>
+</div>
 
-<li>
-We continue looking at how possessive pronouns are processed across languages! The German Research Council extended our AGREE project for 3 more years. The research is being conducted in collaboration with <a target="blank" href=https://vasishth.github.io/>Shravan Vasishth</a> and <a target="blank" href=https://www.jverissimo.net/>João Veríssimo</a> <a target="blank" href=https://gepris.dfg.de/gepris/projekt/317308350?language=en>[read more]</a>
-</li>
+<div class="card news-item">
+  <div class="news-date">Apr 2026</div>
+  <div>
+    <div class="news-title">New center for language science</div>
+    <div class="news-text">Together with colleagues from Linguistics, English Studies and Romance Studies, we founded a center that offers shared technology, statistics support and training across the language sciences. <a href="https://www.uni-frankfurt.de/en/go4tec/competence-centers/gcclas" target="_blank" rel="noopener">Read more</a></div>
+  </div>
+</div>
 
-</ul>
-
-</section>
+</div>

@@ -17,3 +17,45 @@
         margin-bottom: 18px;
         display: block;
     }
+
+/* News section: one box per item, with the date on the left */
+.news-item.card{
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+    column-gap: 1rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1rem 0;
+}
+
+.news-date{
+    color: #00618f;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.6rem;
+}
+
+.news-title{
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.6rem;
+}
+
+.news-text{
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-top: 0.2rem;
+}
+
+.dark .news-date{
+    color: #c6e2f7;
+}
+
+@media (max-width: 575px){
+    .news-item.card{
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .news-date, .news-text{
+        font-size: 0.95rem;
+    }
+}
