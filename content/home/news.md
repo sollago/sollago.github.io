@@ -25,7 +25,7 @@ design:
   <div class="news-date">October 2026</div>
   <div>
     <div class="news-title">Excellence status for Goethe University Frankfurt</div>
-    <div class="news-text">Our university and its partners in Mainz and Darmstadt are now among 15 selected universities and consortia recognized for top-level research in Germany. <a href="https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/rhein-main-universitaeten-in-der-exzellenzstrategie-ausgezeichnet" target="_blank" rel="noopener">Read more</a></div>
+    <div class="news-text">Our university and its partners in Mainz and Darmstadt are now among the 15 universities and consortia recognized for cutting-edge research in Germany. <a href="https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/rhein-main-universitaeten-in-der-exzellenzstrategie-ausgezeichnet" target="_blank" rel="noopener">Read more</a></div>
   </div>
 </div>
 
@@ -33,7 +33,7 @@ design:
   <div class="news-date">July 2026</div>
   <div>
     <div class="news-title">Invited talk at the International Word Processing Conference</div>
-    <div class="news-text">I gave a talk in Lisbon on how humans and computers process the internal structure of words. <a href="https://www.woproc2026.com/" target="_blank" rel="noopener">Read more</a></div>
+    <div class="news-text">I gave a talk in Lisbon on how people use the internal structure of words to predict what comes next, and how computational models can capture this. <a href="https://www.woproc2026.com/" target="_blank" rel="noopener">Read more</a></div>
   </div>
 </div>
 

@@ -111,11 +111,18 @@ h1, h2{
 /* ==========================================================
    MENU BAR
    ========================================================== */
-.navbar{
-    box-shadow: none;
-    border-bottom: 1px solid $line;
+.navbar, .dark .navbar{ box-shadow: none; } // blue bar (grey in dark mode): its colors are in data/themes/theme.toml
+.dark .navbar{ border-bottom: 1px solid $line-dark; }
+.navbar ul.nav-icons li.nav-item > a.nav-link,
+.navbar ul.nav-icons li.nav-item > a.nav-link i{ color: #fff !important; }
+.dark .navbar ul.nav-icons li.nav-item > a.nav-link,
+.dark .navbar ul.nav-icons li.nav-item > a.nav-link i{ color: #d5d9de !important; }
+@media (hover: hover){
+    #navbar-main .main-menu-item .nav-link:hover span{
+        text-decoration: underline;
+        text-underline-offset: 0.35em;
+    }
 }
-.dark .navbar{ border-bottom-color: $line-dark; }
 
 .navbar > .container-xl{
     max-width: $page-width;
@@ -177,8 +184,8 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
     text-align: center;
 }
 .wg-about .avatar{
-    width: 200px;
-    height: 200px;
+    width: 165px;
+    height: 165px;
     margin: 0 auto;
 }
 .wg-about .portrait-title h2{

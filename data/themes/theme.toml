@@ -8,10 +8,10 @@ light = true
 primary = "#00618f"
 
 # Menu
-menu_primary = "#fff"
-menu_text = "#3c4248"
-menu_text_active = "#00618f"
-menu_title = "#00618f"
+menu_primary = "#00618f"
+menu_text = "#ffffff"
+menu_text_active = "#ffffff"
+menu_title = "#ffffff"
 
 # Home sections
 home_section_odd = "#FFFFFF"
