@@ -37,56 +37,26 @@ design:
   view: 4
 ---
 
-<div class="row">
+<div class="pub-list">
 
-<div class="col-12 col-lg-11">
-
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). Are heritage speakers one step ahead in ongoing processes of diachronic change?
-Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension
-of null object constructions. <em> Linguistic Approaches to Bilingualism</em>, 16(3), 369–395. 
-<br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1075/lab.25014.rin" target="_blank" rel="noopener">
-  Publication
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/WBNY8" target="_blank" rel="noopener">
-  Data
-</a>
-
-<br>
-
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Listanti, A., Torregrossa, J., & <strong>Lago, S.</strong> (2026). The acceptance of pre- and postverbal subjects by L1
-and L2 Italian speakers: The role of unaccusativity and information structure. <em>Second Language
-Research</em>. Advance online publication.
-<br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1177/02676583261492157" target="_blank" rel="noopener">
-  Publication
-</a>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/XPUZC" target="_blank" rel="noopener">
-  Data
-</a>
-
-<br>
-
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i> Oltrogge, E., Veríssimo, J., Patil, U., & <strong>Lago, S.</strong> (2025). Memory retrieval and prediction interact in sentence comprehension: an experimental evaluation of a cue-based retrieval model. <em>Journal of Memory and Language</em>, 144, 1–20.
-<br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1016/j.jml.2025.104651" target="_blank" rel="noopener">
-  Publication
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/PDX5Q" target="_blank" rel="noopener">
-  Data
-</a>
-
-</div>
-  
-<div class="btn-links">
-    
-</div>
-  
+<div class="pub">
+<p>Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). <b>Are heritage speakers one step ahead in ongoing processes of diachronic change? Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension of null object constructions.</b> <em>Linguistic Approaches to Bilingualism</em>, 16(3), 369–395.</p>
+<a class="pub-link" href="https://doi.org/10.1075/lab.25014.rin" target="_blank" rel="noopener">Publication</a>
+<a class="pub-link" href="https://doi.org/10.17605/OSF.IO/WBNY8" target="_blank" rel="noopener">Data</a>
 </div>
 
-<div class="see-all">
-      <a href="/archive/publication/" target="_blank">
-        See all publications
-        <i class="fas fa-angle-right"></i>
-      </a>
-    </div>
+<div class="pub">
+<p>Listanti, A., Torregrossa, J., & <strong>Lago, S.</strong> (2026). <b>The acceptance of pre- and postverbal subjects by L1 and L2 Italian speakers: The role of unaccusativity and information structure.</b> <em>Second Language Research</em>. Advance online publication.</p>
+<a class="pub-link" href="https://doi.org/10.1177/02676583261492157" target="_blank" rel="noopener">Publication</a>
+<a class="pub-link" href="https://doi.org/10.17605/OSF.IO/XPUZC" target="_blank" rel="noopener">Data</a>
+</div>
+
+<div class="pub">
+<p>Oltrogge, E., Veríssimo, J., Patil, U., & <strong>Lago, S.</strong> (2025). <b>Memory retrieval and prediction interact in sentence comprehension: an experimental evaluation of a cue-based retrieval model.</b> <em>Journal of Memory and Language</em>, 144, 1–20.</p>
+<a class="pub-link" href="https://doi.org/10.1016/j.jml.2025.104651" target="_blank" rel="noopener">Publication</a>
+<a class="pub-link" href="https://doi.org/10.17605/OSF.IO/PDX5Q" target="_blank" rel="noopener">Data</a>
+</div>
+
+</div>
+
+<a class="see-all-link" href="/archive/publication/">See all publications →</a>

@@ -8,15 +8,19 @@ light = true
 primary = "#00618f"
 
 # Menu
-menu_primary = "#00618f"
-menu_text = "#fff"
-menu_text_active = "#c6e2f7"
-menu_title = "#fff"
+menu_primary = "#fff"
+menu_text = "#3c4248"
+menu_text_active = "#00618f"
+menu_title = "#00618f"
 
 # Home sections
 home_section_odd = "#FFFFFF"
-home_section_even = "#f8f6f5"
+home_section_even = "#f4f6f8"
 
 [dark]
   link = "#c6e2f7"
   link_hover = "#d6eceb"
+  menu_primary = "#272935"
+  menu_text = "#d5d9de"
+  menu_text_active = "#c6e2f7"
+  menu_title = "#c6e2f7"

@@ -1,61 +1,441 @@
-.menu-link{
-    &:hover{
-        color: #c6e2f7 ;
-    }
+/* ==========================================================
+   FONTS (stored on this site, in static/fonts)
+   ========================================================== */
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-ext-400-normal.woff2') format('woff2');
+    unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-400-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-ext-400-italic.woff2') format('woff2');
+    unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-400-italic.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-ext-600-normal.woff2') format('woff2');
+    unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face{
+    font-family: 'Source Sans 3';
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-sans-3-latin-600-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+@font-face{
+    font-family: 'Source Serif 4';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-serif-4-latin-ext-400-normal.woff2') format('woff2');
+    unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face{
+    font-family: 'Source Serif 4';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-serif-4-latin-400-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+@font-face{
+    font-family: 'Source Serif 4';
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-serif-4-latin-ext-600-normal.woff2') format('woff2');
+    unicode-range: U+0100-02FF, U+1E00-1EFF, U+20A0-20CF;
+}
+@font-face{
+    font-family: 'Source Serif 4';
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/source-serif-4-latin-600-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212;
 }
 
-.avatar{
-    transform: scale(0.75);
-    margin-top: -3.4rem;
+
+/* ==========================================================
+   COLORS AND GENERAL SETTINGS
+   ========================================================== */
+$accent: #00618f;
+$accent-dark: #c6e2f7;
+$grey-text: #59626a;
+$grey-text-dark: #b4bbc4;
+$line: #d9dfe4;
+$line-dark: #454957;
+$page-width: 890px;
+
+b, strong, .section-subheading{ font-weight: 600; }
+
+h1, h2{
+    font-weight: 400;
+    color: $accent;
+}
+.dark h1, .dark h2{ color: $accent-dark; }
+
+
+/* ==========================================================
+   MENU BAR
+   ========================================================== */
+.navbar{
+    box-shadow: none;
+    border-bottom: 1px solid $line;
+}
+.dark .navbar{ border-bottom-color: $line-dark; }
+
+.navbar > .container-xl{
+    max-width: $page-width;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.navbar-brand, .navbar-brand:hover{
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+}
+#navbar-main .main-menu-item ul li .nav-link{
+    font-size: 1rem;
+    font-weight: 400;
+}
+ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
+@media (min-width: 992px){
+    #navbar-main .main-menu-item ul li{ margin-left: 0.8rem; }
+    ul.nav-icons{ margin-left: 1rem !important; }
 }
 
-.author-card{
-    .avatar{transform: translateY(60px)}
+
+/* ==========================================================
+   HOMEPAGE: one centered column, titles above the content
+   ========================================================== */
+.home-section{ padding: 56px 0; }
+.home-section:first-of-type{ padding-top: 64px; }
+
+.home-section > .container{ max-width: $page-width; }
+
+.home-section > .container > .row > .section-heading,
+.home-section > .container > .row > .section-heading ~ div{
+    flex: 0 0 100%;
+    max-width: 100%;
+    align-items: flex-start !important;
+    text-align: left;
 }
+.section-heading h1{
+    font-size: 1.7rem;
+    line-height: 1.2;
+    margin-bottom: 1.4rem !important;
+}
+.home-section .section-heading.mb-3{ margin-bottom: 0 !important; }
 
-#person-email{
-        margin-bottom: 18px;
-        display: block;
-    }
 
-/* News section: one box per item, with the date on the left */
-.news-item.card{
+/* ---------- Top of the homepage: photo and name on the left, bio on the right ---------- */
+.wg-about > .container > .row{
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    column-gap: 48px;
+    margin: 0;
+}
+.wg-about > .container > .row > .col-lg-4,
+.wg-about > .container > .row > .col-lg-8{
+    max-width: 100%;
+    padding: 0;
+}
+.wg-about #profile{
+    padding: 0;
+    text-align: center;
+}
+.wg-about .avatar{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+}
+.wg-about .portrait-title h2{
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.15;
+    color: $accent;
+    margin: 1.1rem 0 0.4rem;
+}
+.dark .wg-about .portrait-title h2{ color: $accent-dark; }
+.wg-about .portrait-title h3{
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: $grey-text;
+    margin: 0 0 0.25rem;
+}
+.dark .wg-about .portrait-title h3{ color: $grey-text-dark; }
+
+.wg-about #profile ul.network-icon{
+    justify-content: center;
+    margin: 0.7rem 0 0;
+}
+.wg-about .network-icon li{ margin-right: 16px; }
+.wg-about .network-icon li:last-of-type{ margin-right: 0; }
+.wg-about .big-icon{ font-size: 1.35rem; }
+
+.wg-about .article-style p{ margin-top: 0; }
+.wg-about .article-style, .wg-about .article-style p{ margin-bottom: 0; }
+.wg-about .section-subheading{
+    font-size: 0.95rem;
+    margin: 1.4rem 0 0.2rem;
+}
+.wg-about ul.ul-interests{
+    list-style: disc;
+    padding-left: 1.1rem;
+}
+.wg-about ul.ul-interests li::marker{ color: $accent; }
+.dark .wg-about ul.ul-interests li::marker{ color: $accent-dark; }
+.wg-about ul.ul-interests li, .wg-about ul.ul-edu li .description p.course{
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+}
+.wg-about ul.ul-edu{ margin-left: 1.9rem; }
+.wg-about ul.ul-edu li{ padding: 0; }
+.wg-about ul.ul-edu .fa-li{
+    left: -1.9rem;
+    width: auto;
+    font-size: 0.95rem;
+    line-height: 1.45rem;
+    color: $accent;
+}
+.dark .wg-about ul.ul-edu .fa-li{ color: $accent-dark; }
+.wg-about ul.ul-edu li .description p.institution{
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: $grey-text;
+    margin: 0;
+}
+.dark .wg-about ul.ul-edu li .description p.institution{ color: $grey-text-dark; }
+
+
+/* ---------- News: one row per item, with the date on the left ---------- */
+.news-item{
     display: grid;
     grid-template-columns: 5rem minmax(0, 1fr);
-    column-gap: 1rem;
-    padding: 1.1rem 1.25rem;
-    margin: 0 0 1rem 0;
+    column-gap: 0.6rem;
+    padding: 0.9rem 0;
 }
+.news-item + .news-item{ border-top: 1px solid $line; }
+.dark .news-item + .news-item{ border-top-color: $line-dark; }
+.news-item:first-child{ padding-top: 0; }
+.news-item:last-child{ padding-bottom: 0; }
 
 .news-date{
-    color: #00618f;
-    font-size: 0.8rem;
-    font-weight: 700;
-    line-height: 1.6rem;
-}
-
-.news-title{
-    font-size: 1rem;
-    font-weight: 700;
-    line-height: 1.6rem;
-}
-
-.news-text{
+    color: $accent;
     font-size: 0.85rem;
+    line-height: 1.6rem;
+}
+.dark .news-date{ color: $accent-dark; }
+.news-title{
+    font-weight: 600;
+    line-height: 1.6rem;
+}
+.news-text, .course-info{
+    color: $grey-text;
+    font-size: 0.9rem;
     line-height: 1.6;
-    margin-top: 0.2rem;
+}
+.dark .news-text, .dark .course-info{ color: $grey-text-dark; }
+
+
+/* ---------- Publications (homepage and full list) ---------- */
+.pub{
+    margin-bottom: 1.1rem;
+    line-height: 1.55;
+}
+.pub p{
+    display: inline;
+    margin: 0 0.5rem 0 0;
+}
+.pub b{ font-weight: 600; }          // titles
+.pub strong{ font-weight: inherit; } // your name; use 600 to make it bold
+.pub-link{
+    display: inline-block;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-right: 0.5rem;
+    border-bottom: 1px solid rgba($accent, 0.3);
+}
+.pub-link:hover{ border-bottom-color: $accent; }
+.dark .pub-link{ border-bottom-color: rgba($accent-dark, 0.4); }
+.see-all-link{ font-weight: 600; }
+
+
+/* ---------- Teaching: courses in two columns ---------- */
+.course-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem 2.2rem;
+}
+.course-title{
+    font-weight: 600;
+    line-height: 1.4;
 }
 
-.dark .news-date{
-    color: #c6e2f7;
+
+/* ---------- Contact: details on the left, postal address on the right ---------- */
+.contact-list{
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+}
+.contact-list > div + div{
+    border-left: 1px solid $line;
+    padding-left: 2.6rem;
+}
+.dark .contact-list > div + div{ border-left-color: $line-dark; }
+
+.contact-item{
+    position: relative;
+    padding-left: 1.65rem;
+}
+.contact-item + .contact-item{ margin-top: 0.8rem; }
+.contact-item i{
+    position: absolute;
+    left: 0;
+    width: 1.1rem;
+    text-align: center;
+    font-size: 0.85rem;
+    line-height: 1.6rem;
+    color: $accent;
+}
+.dark .contact-item i{ color: $accent-dark; }
+.contact-title{
+    font-weight: 600;
+    line-height: 1.6rem;
+}
+.contact-text{
+    color: $grey-text;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+.dark .contact-text{ color: $grey-text-dark; }
+
+
+/* ==========================================================
+   PUBLICATIONS PAGE: years on the left, references on the right
+   ========================================================== */
+.article-container{
+    max-width: $page-width;
+    padding: 0 15px;
+}
+.article-container .article-style{ overflow: visible; } // needed for the fixed year labels
+.article-container > h1{
+    font-size: 2.3rem;
+    margin: 1.6rem 0 0.6rem;
+}
+.year-menu{
+    display: flex;
+    justify-content: space-between;
+    position: sticky; // the menu stays visible while scrolling
+    top: 70px;
+    z-index: 10;
+    padding: 0.7rem 0;
+    background: #fff;
+    border-bottom: 1px solid $line;
+}
+.dark .year-menu{
+    background: hsla(231, 15%, 16%, 1);
+    border-bottom-color: $line-dark;
+}
+.year-menu a{
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    background: #f0f3f5;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    transition: none;
+}
+.year-menu a:hover, .year-menu a.current{
+    background: $accent;
+    color: #fff;
+}
+.dark .year-menu a{ background: #343846; }
+.dark .year-menu a:hover, .dark .year-menu a.current{
+    background: $accent-dark;
+    color: #23252f;
 }
 
-@media (max-width: 575px){
-    .news-item.card{
-        grid-template-columns: minmax(0, 1fr);
-    }
+.pub-year{
+    display: grid;
+    grid-template-columns: 128px minmax(0, 1fr);
+    scroll-margin-top: 48px; // height of the year menu
+    border-top: 1px solid $line;
+    padding: 1.5rem 0 0.4rem;
+}
+.dark .pub-year{ border-top-color: $line-dark; }
+.pub-year:first-child{ border-top: 0; }
+.article-style .pub-year h2{
+    position: sticky; // the year stays visible while scrolling
+    top: 140px;
+    align-self: start;
+    font-size: 1.2rem;
+    line-height: 1.55rem;
+    margin: 0;
+}
 
-    .news-date, .news-text{
-        font-size: 0.95rem;
+
+/* ==========================================================
+   SMALL SCREENS
+   ========================================================== */
+@media (max-width: 767px){
+    .home-section{ padding: 40px 0; }
+    .home-section:first-of-type{ padding-top: 40px; }
+
+    .wg-about > .container > .row{ display: block; }
+    .wg-about .avatar{
+        display: block;
+        width: 150px;
+        height: 150px;
     }
+    .wg-about #profile{ margin-bottom: 1.6rem; }
+    .wg-about .col-md-7{ margin-top: 1rem; }
+
+    .news-item, .pub-year, .course-list, .contact-list{ grid-template-columns: minmax(0, 1fr); }
+    .contact-list > div + div{
+        border-left: 0;
+        padding-left: 0;
+        margin-top: 0.8rem;
+    }
+    .article-style .pub-year h2{
+        position: static;
+        margin-bottom: 0.7rem;
+    }
+    .year-menu{ // one row that can be swiped sideways
+        top: 50px;
+        justify-content: flex-start;
+        gap: 0.4rem;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+    .year-menu::-webkit-scrollbar{ display: none; }
+    .news-text, .news-date, .course-info, .contact-text, .pub-link{ font-size: 0.95rem; }
 }

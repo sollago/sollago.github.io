@@ -1,11 +1,11 @@
 # Font style metadata
 name = "Theme"
 
-# Optional Google font URL
-google_fonts = "family=Lato:wght@400&family=Montserrat&family=Roboto+Mono&display=swap"
+# Fonts are stored on this site (static/fonts), not loaded from Google
+google_fonts = ""
 
 # Font families
-heading_font = "Lato" 
-body_font = "Lato"
-nav_font = "Lato"
-mono_font = "Roboto Mono"
+heading_font = "Source Serif 4"
+body_font = "Source Sans 3"
+nav_font = "Source Sans 3"
+mono_font = "monospace"

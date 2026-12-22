@@ -4,16 +4,16 @@
 #   The weight parameter defines the order that the links will appear in.
 
 main:
-  - name: <span class="menu-link" style = "font-size:20px"> News </span>
+  - name: News
     url: '#news'
     weight: 10
-  - name: <span class="menu-link" style = "font-size:20px"> Publications </span>
+  - name: Publications
     url: '#publications'
     weight: 20
-  - name: <span class="menu-link" style = "font-size:20px"> Teaching </span>
+  - name: Teaching
     url: '#teaching'
     weight: 30
-  - name: <span class="menu-link" style = "font-size:20px"> Contact </span>
+  - name: Contact
     url: '#contact'
     weight: 40
 # Link to a PDF of your resume/CV from the menu.

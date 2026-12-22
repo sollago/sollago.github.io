@@ -21,7 +21,7 @@ design:
 ---
 <div class="news-list">
 
-<div class="card news-item">
+<div class="news-item">
   <div class="news-date">Oct 2026</div>
   <div>
     <div class="news-title">Excellence status for Goethe University Frankfurt</div>
@@ -29,7 +29,7 @@ design:
   </div>
 </div>
 
-<div class="card news-item">
+<div class="news-item">
   <div class="news-date">Jul 2026</div>
   <div>
     <div class="news-title">Invited talk at the International Word Processing Conference</div>
@@ -37,7 +37,7 @@ design:
   </div>
 </div>
 
-<div class="card news-item">
+<div class="news-item">
   <div class="news-date">Apr 2026</div>
   <div>
     <div class="news-title">New center for language science</div>
