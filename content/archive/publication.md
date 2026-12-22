@@ -13,7 +13,23 @@ share: false
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Martinez-Bruera, M., Weingärtner, D., Listanti, A., Gattei, C., Alvarez, C. J., Barber, H., Veríssimo, J., Rinke, E., & <strong>Lago, S.</strong> (submitted). Optionality and dative clitic doubling in Spanish: Evaluating diachrony-based expectations of processing advantages.
+Mnogogreshnova, S., Vilà Dolado, C., Rinke, E., Schulz, P., & <strong>Lago, S.</strong> (submitted).  Comprehending
+negation in Spanish and German: The role of negator position.
+</ul>
+
+<br>
+
+<ul class="default simple">
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+Santos Gomes, J., <strong>Lago, S.</strong>, & Veríssimo, J. (submitted). Evidence for age-related improvements in
+language prediction.
+</ul>
+
+<br>
+
+<ul class="default simple">
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+Martinez-Bruera, M., Weingärtner, D., Listanti, A., Gattei, C., Alvarez, C. J., Barber, H., Veríssimo, J., Rinke, E., & <strong>Lago, S.</strong> (under review). Optionality and dative clitic doubling in Spanish: Evaluating diachrony-based expectations of processing advantages.
 </ul>
 
 <br>
@@ -36,19 +52,24 @@ Veríssimo, J., & <strong>Lago, S.</strong> (under review). A novel method for d
 </a>
 </ul>
 
-<br>
-
-<ul class="default simple">
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Listanti, A., Torregrossa, & <strong>Lago, S.</strong> (under review). L1 and L2 sensitivity to unaccusativity and information structure constraints on Italian word order.
-</ul>
-
-<br>
-
 </div>
 
 <div class="section" id="2026">
 <h2>2026</h2>
+
+<ul class="default simple">
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+Listanti, A., Torregrossa, & <strong>Lago, S.</strong> (2026). L1 and L2 sensitivity to unaccusativity and information structure constraints on Italian word order.
+<br>
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1177/02676583261492157" target="_blank" rel="noopener">
+  Publication
+</a>
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/XPUZC" target="_blank" rel="noopener">
+  Data
+</a>
+</ul>
+
+<br>
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
@@ -59,6 +80,7 @@ Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/WBNY8" target="_blank" rel="noopener">
   Data
 </a>
+
 </ul>
 
 <br>
