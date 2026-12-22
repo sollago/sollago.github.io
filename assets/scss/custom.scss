@@ -384,12 +384,16 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
     white-space: nowrap;
     transition: none;
 }
-.year-menu a:hover, .year-menu a.current{
+.year-menu a.current{ // the year in view: only one at a time
     background: $accent;
     color: #fff;
 }
+@media (hover: hover){ // mouse pointer only: phones keep "hover" on after a tap
+    .year-menu a:not(.current):hover{ box-shadow: inset 0 0 0 1px $accent; }
+    .dark .year-menu a:not(.current):hover{ box-shadow: inset 0 0 0 1px $accent-dark; }
+}
 .dark .year-menu a{ background: #343846; }
-.dark .year-menu a:hover, .dark .year-menu a.current{
+.dark .year-menu a.current{
     background: $accent-dark;
     color: #23252f;
 }
@@ -450,13 +454,16 @@ footer .powered-by + .powered-by::before{ content: '· '; }
         position: static;
         margin-bottom: 0.7rem;
     }
-    .year-menu{ // one row that can be swiped sideways
+    .year-menu{ // two rows of five years
         top: 50px;
-        justify-content: flex-start;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
         gap: 0.4rem;
-        overflow-x: auto;
-        scrollbar-width: none;
+        padding: 0.6rem 0;
     }
-    .year-menu::-webkit-scrollbar{ display: none; }
+    .year-menu a{
+        padding: 0.2rem 0.15rem;
+        text-align: center;
+    }
     .news-text, .news-date, .course-info, .contact-text, .pub-link{ font-size: 0.95rem; }
 }
