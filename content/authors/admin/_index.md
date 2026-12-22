@@ -51,7 +51,7 @@ social:
 - icon: cv
   icon_pack: ai
   #link: uploads/resume.pdf
-  link: "javascript: window.open('https://sollago.github.io/uploads/resume.pdf')" # Does not work for users who disabled javascript
+  link: https://sollago.github.io/uploads/resume.pdf
   #link: "javascript: window.open('uploads/resume.pdf')" # Does not work for users who disabled javascript
   
 

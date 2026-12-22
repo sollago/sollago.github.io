@@ -12,6 +12,10 @@ weight: 130
 title: Contact
 subtitle:
 
+content:
+  # Show the email as plain text instead of a clickable link
+  autolink: false
+
 design:
   columns: '2'
 ---

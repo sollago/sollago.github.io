@@ -3,7 +3,7 @@ title: "Publications"
 layout: archive
 # hidden: true
 type: posts
-date: "2026-06-07"
+date: "2026-12-22"
 # summary: This page contains all publications
 share: false
 ---
@@ -13,7 +13,7 @@ share: false
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Mnogogreshnova, S., Vilà Dolado, C., Rinke, E., Schulz, P., & <strong>Lago, S.</strong> (submitted).  Comprehending
+Mnogogreshnova, S., Vilà Dolado, C., Rinke, E., Schulz, P., & <strong>Lago, S.</strong> (submitted). Comprehending
 negation in Spanish and German: The role of negator position.
 </ul>
 
@@ -29,23 +29,30 @@ language prediction.
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Martinez-Bruera, M., Weingärtner, D., Listanti, A., Gattei, C., Alvarez, C. J., Barber, H., Veríssimo, J., Rinke, E., & <strong>Lago, S.</strong> (under review). Optionality and dative clitic doubling in Spanish: Evaluating diachrony-based expectations of processing advantages.
+Bechtel, J., Patil, U., Seltmann, H., Schumann, A. K., & <strong>Lago, S.</strong> (submitted). Similar comprehension, different reading: How German learners process Plain and Easy Language.
 </ul>
 
 <br>
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Sá-Leite, A. R., Fraga, I., Eichler, L., & <strong>Lago, S.</strong> (under review). Beyond canonical endings: The role of orthographic cues in grammatical gender retrieval in Spanish and German.
+Martinez-Bruera, M., Weingärtner, D., Listanti, A., Gattei, C., Alvarez, C. J., Barber, H., Veríssimo, J., Rinke, E., & <strong>Lago, S.</strong> (under revision). Optionality and dative clitic doubling in Spanish: Evaluating diachrony-based expectations of processing advantages.
 </ul>
 
 <br>
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Veríssimo, J., & <strong>Lago, S.</strong> (under review). A novel method for detecting the onset of experimental effects in visual world eye-tracking.
+Sá-Leite, A. R., Fraga, I., Eichler, L., & <strong>Lago, S.</strong> (under revision). Beyond canonical endings: The role of orthographic cues in grammatical gender retrieval in Spanish and German.
+</ul>
+
 <br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://osf.io/preprints/psyarxiv/yk4xb_v4" target="_blank" rel="noopener">
+
+<ul class="default simple">
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+Veríssimo, J., & <strong>Lago, S.</strong> (under revision). A novel method for detecting the onset of experimental effects in visual world eye-tracking.
+<br>
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.31234/osf.io/yk4xb_v6" target="_blank" rel="noopener">
   Preprint
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.17605/OSF.IO/9ETHQ" target="_blank" rel="noopener">
   Data
@@ -59,7 +66,7 @@ Veríssimo, J., & <strong>Lago, S.</strong> (under review). A novel method for d
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Listanti, A., Torregrossa, & <strong>Lago, S.</strong> (2026). L1 and L2 sensitivity to unaccusativity and information structure constraints on Italian word order.
+Listanti, A., Torregrossa, J., & <strong>Lago, S.</strong> (2026). The acceptance of pre- and postverbal subjects by L1 and L2 Italian speakers: The role of unaccusativity and information structure. <em>Second Language Research</em>. Advance online publication.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1177/02676583261492157" target="_blank" rel="noopener">
   Publication
@@ -73,7 +80,7 @@ Listanti, A., Torregrossa, & <strong>Lago, S.</strong> (2026). L1 and L2 sensiti
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). Are heritage speakers one step ahead in ongoing processes of diachronic change? <em>Linguistic Approaches to Bilingualism</em>, 16(3), 369–395.
+Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). Are heritage speakers one step ahead in ongoing processes of diachronic change? Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension of null object constructions. <em>Linguistic Approaches to Bilingualism</em>, 16(3), 369–395.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1075/lab.25014.rin" target="_blank" rel="noopener">
   Publication
@@ -176,7 +183,7 @@ Oltrogge, E., Veríssimo, J., Patil, U., & <strong>Lago, S.</strong> (2025). Mem
 
 <ul class="default simple">
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Kandel, M., Pañeda, C., Bahmanian, N., Bruera, M. M., Phillips, C., & <strong>Lago, S.</strong> (2025). Number and grammatical gender attraction in Spanish pronouns: Evidence for a syntactic route to their features. <em>Journal of Cognition</em>, 8(1), 1–20.
+Kandel, M., Pañeda, C., Bahmanian, N., Martinez-Bruera, M., Phillips, C., & <strong>Lago, S.</strong> (2025). Number and grammatical gender attraction in Spanish pronouns: Evidence for a syntactic route to their features. <em>Journal of Cognition</em>, 8(1), 1–20.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.5334/joc.416" target="_blank" rel="noopener">
   Publication
@@ -374,6 +381,14 @@ Data
 </a>
 <br><br>
 
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+<strong>Lago, S.</strong>, Mosca, M., &amp; Stutter Garcia, A. (2021). The role of crosslinguistic influence in multilingual processing: Lexicon versus syntax. <em>Language Learning</em>, 71(S1), 163–192. 
+<br>
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1111/lang.12412" target="_blank" rel="noopener">
+  Publication
+</a>
+<br><br>
+
 </ul>
 
 </div>
@@ -384,15 +399,7 @@ Data
 <ul class="default simple">
 
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-<strong>Lago, S.</strong>, Stutter Garcia, A., &amp; Mosca, M. (2020). The role of crosslinguistic influence in multilingual processing: Lexicon vs. syntax. <em>Language Learning</em>, 71(S1), 163–192. 
-<br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1111/lang.12412" target="_blank" rel="noopener">
-  Publication
-</a>
-<br><br>
-
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Avetisyan, S., <strong>Lago, S.</strong>, &amp; Vasishth, S. (2020). Does case-marking affect subject-verb agreement attraction in sentence comprehension? <em>Journal of Memory and Language</em>, 112.
+Avetisyan, S., <strong>Lago, S.</strong>, &amp; Vasishth, S. (2020). Does case-marking affect agreement attraction in comprehension? <em>Journal of Memory and Language</em>, 112.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1016/j.jml.2020.104087" target="_blank" rel="noopener">
 Publication
@@ -541,6 +548,17 @@ Preprint
 </a>
 <br><br>
 
+<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+Jacob, G., <strong>Lago, S.</strong>, & Patterson, C. (2017). L2 processing and memory retrieval: Some
+empirical and conceptual challenges. Commentary on Ian Cunnings’ keynote article
+entitled “Parsing and working memory in bilingual sentence processing”. <em>Bilingualism:
+Language and Cognition</em>, 20(4), 691–693.
+<br>
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1017/S1366728916000948" target="_blank" rel="noopener">
+Publication
+</a>
+<br><br>
+
 </ul>
 
 </div>
@@ -551,21 +569,10 @@ Preprint
 <ul class="default simple">
 
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Jacob, G., <strong>Lago, S.</strong>, & Patterson, C. (2016). L2 processing and memory retrieval: Some
-empirical and conceptual challenges. Commentary on Ian Cunnings’ keynote article
-entitled “Parsing and working memory in bilingual sentence processing”. <em>Bilingualism:
-Language and Cognition</em>, 20(4), 691–693.
-<br>
-<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1017/S1366728916000948" target="_blank" rel="noopener">
-Publication
-</a>
-<br><br>
-
-<i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Marijuan, S., <strong>Lago, S.</strong>, & Sanz C. (2016). Can English-Spanish emerging bilinguals use
-agreement morphology to overcome word order bias? In A. E. Tyler, L. Ortega, & M. Uno
-(eds.) <em>Usage-based approaches to language, language learning, and multilingualism.</em>
-Washington, DC: Georgetown University Press.
+Marijuan, S., <strong>Lago, S.</strong>, & Sanz, C. (2016). Can English-Spanish emerging bilinguals use
+agreement morphology to overcome word order bias? In L. Ortega, A. E. Tyler, H. I. Park, & M. Uno
+(Eds.), <em>The usage-based study of language learning and multilingualism</em> (pp. 189–210).
+Georgetown University Press.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/archive/Marijuan_Lago_Sanz_2016.pdf" target="_blank" rel="noopener">
 Publication

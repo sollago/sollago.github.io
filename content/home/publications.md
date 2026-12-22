@@ -42,7 +42,7 @@ design:
 <div class="col-12 col-lg-11">
 
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong> Lago, S.</strong>(2026). Are heritage speakers one step ahead in ongoing processes of diachronic change?
+Rinke, E., Weingärtner, D., Flores, C., Martinez-Bruera, M., Listanti, A., Novo Gomes, J., & <strong>Lago, S.</strong> (2026). Are heritage speakers one step ahead in ongoing processes of diachronic change?
 Comparing heritage speakers with speakers of two varieties of Portuguese in their comprehension
 of null object constructions. <em> Linguistic Approaches to Bilingualism</em>, 16(3), 369–395. 
 <br>
@@ -55,9 +55,9 @@ of null object constructions. <em> Linguistic Approaches to Bilingualism</em>, 1
 <br>
 
 <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-Listanti, A., Torregrossa, J., & <strong>Lago, S.</strong>, (2026). The acceptance of pre- and postverbal subjects by L1
+Listanti, A., Torregrossa, J., & <strong>Lago, S.</strong> (2026). The acceptance of pre- and postverbal subjects by L1
 and L2 Italian speakers: The role of unaccusativity and information structure. <em>Second Language
-Research</em>, Advance online publication.
+Research</em>. Advance online publication.
 <br>
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1177/02676583261492157" target="_blank" rel="noopener">
   Publication
