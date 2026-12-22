@@ -1,7 +1,9 @@
-# IDEs
+# System and editor files
+.DS_Store
 .idea/
 
-# Hugo
+# Hugo (created automatically)
 /resources/
+.hugo_build.lock
 jsconfig.json
 node_modules/
