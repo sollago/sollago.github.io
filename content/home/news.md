@@ -33,7 +33,7 @@ design:
   <div class="news-date">July 2026</div>
   <div>
     <div class="news-title">Invited talk at the International Word Processing Conference</div>
-    <div class="news-text">I gave a talk in Lisbon on how humans and computers process word-internal structure. <a href="https://www.woproc2026.com/" target="_blank" rel="noopener">Read more</a></div>
+    <div class="news-text">I gave a talk in Lisbon on how humans and computers process the internal structure of words. <a href="https://www.woproc2026.com/" target="_blank" rel="noopener">Read more</a></div>
   </div>
 </div>
 

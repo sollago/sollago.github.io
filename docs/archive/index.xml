@@ -26,8 +26,7 @@
 &lt;a href=&#34;#y-2022&#34;&gt;2022&lt;/a&gt;
 &lt;a href=&#34;#y-2021&#34;&gt;2021&lt;/a&gt;
 &lt;a href=&#34;#y-2020&#34;&gt;2020&lt;/a&gt;
-&lt;a href=&#34;#y-2019&#34;&gt;2019&lt;/a&gt;
-&lt;a href=&#34;#y-until-2018&#34;&gt;Until 2018&lt;/a&gt;
+&lt;a href=&#34;#y-until-2019&#34;&gt;Until 2019&lt;/a&gt;
 &lt;/div&gt;
 &lt;div class=&#34;pub-list&#34;&gt;
 &lt;div class=&#34;pub-year&#34; id=&#34;y-ongoing&#34;&gt;
@@ -228,8 +227,8 @@
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;div class=&#34;pub-year&#34; id=&#34;y-2019&#34;&gt;
-&lt;h2&gt;2019&lt;/h2&gt;
+&lt;div class=&#34;pub-year&#34; id=&#34;y-until-2019&#34;&gt;
+&lt;h2&gt;Until 2019&lt;/h2&gt;
 &lt;div&gt;
 &lt;div class=&#34;pub&#34;&gt;
 &lt;p&gt;&lt;strong&gt;Lago, S.&lt;/strong&gt;, Namyst, A., Jäger, L., &amp; Lau, E. (2019). &lt;b&gt;Antecedent access mechanisms in pronoun processing: Evidence from the N400.&lt;/b&gt; &lt;em&gt;Language, Cognition &amp; Neuroscience&lt;/em&gt;, 34(5), &lt;span class=&#34;pages&#34;&gt;641–661&lt;/span&gt;.&lt;/p&gt;
@@ -251,11 +250,6 @@
 &lt;a class=&#34;pub-link&#34; href=&#34;https://osf.io/jk7dg/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Preprint&lt;/a&gt;
 &lt;a class=&#34;pub-link&#34; href=&#34;https://osf.io/6sf2r/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Data&lt;/a&gt;
 &lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class=&#34;pub-year&#34; id=&#34;y-until-2018&#34;&gt;
-&lt;h2&gt;Until 2018&lt;/h2&gt;
-&lt;div&gt;
 &lt;div class=&#34;pub&#34;&gt;
 &lt;p&gt;&lt;strong&gt;Lago, S.&lt;/strong&gt;, &amp; Felser, C. (2018). &lt;b&gt;Agreement attraction in native and non-native speakers of German.&lt;/b&gt; &lt;em&gt;Applied Psycholinguistics&lt;/em&gt;, 39(3), &lt;span class=&#34;pages&#34;&gt;619–647&lt;/span&gt;.&lt;/p&gt;
 &lt;a class=&#34;pub-link&#34; href=&#34;https://doi.org/10.1017/S0142716417000601&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Publication&lt;/a&gt;

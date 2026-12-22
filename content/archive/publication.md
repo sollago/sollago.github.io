@@ -17,8 +17,7 @@ profile: false
 <a href="#y-2022">2022</a>
 <a href="#y-2021">2021</a>
 <a href="#y-2020">2020</a>
-<a href="#y-2019">2019</a>
-<a href="#y-until-2018">Until 2018</a>
+<a href="#y-until-2019">Until 2019</a>
 </div>
 
 <div class="pub-list">
@@ -270,8 +269,8 @@ profile: false
 </div>
 </div>
 
-<div class="pub-year" id="y-2019">
-<h2>2019</h2>
+<div class="pub-year" id="y-until-2019">
+<h2>Until 2019</h2>
 <div>
 
 <div class="pub">
@@ -298,12 +297,6 @@ profile: false
 <a class="pub-link" href="https://osf.io/6sf2r/" target="_blank" rel="noopener">Data</a>
 </div>
 
-</div>
-</div>
-
-<div class="pub-year" id="y-until-2018">
-<h2>Until 2018</h2>
-<div>
 
 <div class="pub">
 <p><strong>Lago, S.</strong>, & Felser, C. (2018). <b>Agreement attraction in native and non-native speakers of German.</b> <em>Applied Psycholinguistics</em>, 39(3), <span class="pages">619–647</span>.</p>
