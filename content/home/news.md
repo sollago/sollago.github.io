@@ -40,7 +40,7 @@ design:
 <div class="news-item">
   <div class="news-date">Apr 2026</div>
   <div>
-    <div class="news-title">New center for language science</div>
+    <div class="news-title">New Center for Language Science</div>
     <div class="news-text">Together with colleagues from Linguistics, English Studies and Romance Studies, we founded a center that offers shared technology, statistics support and training across the language sciences. <a href="https://www.uni-frankfurt.de/en/go4tec/competence-centers/gcclas" target="_blank" rel="noopener">Read more</a></div>
   </div>
 </div>
