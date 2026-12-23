@@ -16,6 +16,7 @@ Source files of https://sollago.github.io
 | CV | `static/uploads/resume.pdf` |
 | Layout and style | `assets/scss/custom.scss` |
 | Colors of the top bar and sections | `data/themes/theme.toml` |
+| Corrected template files (avoid a `.Path` warning from `hugo`) | `layouts/index.json`, `layouts/partials/site_head.html`, `layouts/partials/widget_page.html` |
 
 The `docs` folder is the finished website. It is created by `hugo`, so don't edit it by hand.
 
