@@ -40,8 +40,8 @@ design:
 <div class="news-item">
   <div class="news-date">April 2026</div>
   <div>
-    <div class="news-title">New Center for Language Science</div>
-    <div class="news-text">Together with colleagues from Linguistics, English Studies and Romance Studies, we founded a center that offers shared technology, statistics support and training across the language sciences. <a href="https://www.uni-frankfurt.de/en/go4tec/competence-centers/gcclas" target="_blank" rel="noopener">Read more</a></div>
+    <div class="news-title">New Goethe Competence Center for Language Science</div>
+    <div class="news-text">Together with 12 colleagues, we founded a center that brings together research infrastructure and methodological expertise for researchers across the language sciences. <a href="https://www.uni-frankfurt.de/en/go4tec/competence-centers/gcclas" target="_blank" rel="noopener">Read more</a></div>
   </div>
 </div>
 

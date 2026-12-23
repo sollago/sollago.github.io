@@ -214,6 +214,7 @@ ul.nav-icons li.nav-item a.nav-link{ font-size: 0.95rem; }
 .wg-about .big-icon{ font-size: 1.35rem; }
 
 .wg-about .article-style p{ margin-top: 0; }
+.wg-about .article-style p + p{ margin-top: 0.9rem; }     // space between paragraphs of the bio
 .wg-about .article-style, .wg-about .article-style p{ margin-bottom: 0; }
 .wg-about .section-subheading{
     font-size: 0.95rem;
